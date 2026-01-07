@@ -121,8 +121,8 @@ class Preferences(AddonPreferences):
     logging_level: EnumProperty(
         name="Logging Level",
         items=log_levels,
-        get=get_log_level,
-        set=set_log_level,
+        # get=get_log_level,
+        # set=set_log_level,
         default=2,
     )
     hide_inactive_constraints: BoolProperty(
